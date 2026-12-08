@@ -1,0 +1,18 @@
+{
+  "name": "polonyna-landing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "http-server site -p 8080",
+    "format": "prettier --write site/**/*.css",
+    "check": "prettier --check site ; echo Перевірку завершено",
+    "prebuild": "rm -rf dist",
+    "build": "mkdir dist && cp -r site dist/"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "prettier": "*"
+  }
+}
