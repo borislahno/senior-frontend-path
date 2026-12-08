@@ -1,6 +1,7 @@
 #!/bin/sh
+set -e
 echo "== 1. Залежності =="
-npm install
+npm ci
 echo "== 2. Перевірка форматування =="
 npm run check
 echo "== 3. Збірка =="

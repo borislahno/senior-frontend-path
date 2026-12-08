@@ -4,15 +4,17 @@
   "private": true,
   "scripts": {
     "start": "http-server site -p 8080",
-    "format": "prettier --write site/**/*.css",
-    "check": "prettier --check site ; echo Перевірку завершено",
+    "format": "prettier --write \"site/**/*.{css,js,html}\"",
+    "check": "prettier --check site/",
     "prebuild": "rm -rf dist",
-    "build": "mkdir dist && cp -r site dist/"
+    "build": "mkdir dist && cp -r site/. dist/"
   },
   "engines": {
-    "node": ">=22"
+    "node": "22"
   },
-  "dependencies": {
-    "prettier": "*"
+  "devDependencies": {
+    "echo": "^0.1.9",
+    "prettier": "3.10.2",
+    "http-server": "14.1.1"
   }
 }
