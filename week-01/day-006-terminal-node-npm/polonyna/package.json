@@ -13,8 +13,7 @@
     "node": "22"
   },
   "devDependencies": {
-    "echo": "^0.1.9",
-    "prettier": "3.10.2",
-    "http-server": "14.1.1"
+    "http-server": "14.1.1",
+    "prettier": "3.10.2"
   }
 }
