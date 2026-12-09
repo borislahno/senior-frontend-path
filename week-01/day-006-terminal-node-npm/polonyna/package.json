@@ -7,7 +7,7 @@
     "format": "prettier --write \"site/**/*.{css,js,html}\"",
     "check": "prettier --check site/",
     "prebuild": "rm -rf dist",
-    "build": "mkdir dist && cp -r site/. dist/"
+    "build": "mkdir dist && cp -r site/ dist/"
   },
   "engines": {
     "node": "22"

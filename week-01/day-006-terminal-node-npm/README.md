@@ -412,4 +412,19 @@ npm ci  відмовився, тому що він запускає встано
 Впринципі усі мої припущення справдились.
 
 ## Доопрацювання
-1. 
+1. Швидше за все я запустив команду npm install echo "Some text" без роздільника ; і npm сприйняв це як пакет, а не команду для виконання.
+2. Вивід:
+```
+mac@Macs-MacBook-Pro polonyna % find dist
+dist
+dist/index.html
+dist/css
+dist/css/main.css
+dist/css/pages
+dist/css/pages/tour.css
+```
+3. результату видно, що після виконання білда в папку dist копіюється вміст папки site, а не ціла папка site. На linux поведінка буде іншою, там скопіюється ціла папка site.
+4. База: https://shop.example.com/catalog/shoes/item?id=7
+ - https://shop.example.com/catalog/sale
+ - https://shop.example.com/catalog/shoes/size
+В обох випадках запит піде на сервер.
